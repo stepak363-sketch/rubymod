@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "rubymod",
+  "version": "${version}",
+  "name": "Ruby Mod",
+  "description": "Рубиновая руда, рубин, броня, инструменты, бумеранг и набор блоков.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "icon": "assets/rubymod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.rubymod.RubyMod"
+    ],
+    "client": [
+      "com.example.rubymod.RubyModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

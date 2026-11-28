@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "rubymod:block/ruby_slab"
+    },
+    "type=top": {
+      "model": "rubymod:block/ruby_slab_top"
+    },
+    "type=double": {
+      "model": "rubymod:block/ruby_block"
+    }
+  }
+}
