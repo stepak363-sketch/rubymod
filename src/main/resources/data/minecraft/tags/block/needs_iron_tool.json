@@ -1,0 +1,9 @@
+{
+  "values": [
+    "rubymod:ruby_block",
+    "rubymod:ruby_stairs",
+    "rubymod:ruby_slab",
+    "rubymod:ruby_door",
+    "rubymod:ruby_trapdoor"
+  ]
+}

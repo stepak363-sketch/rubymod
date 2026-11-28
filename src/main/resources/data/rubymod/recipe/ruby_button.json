@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "rubymod:ruby"
+    }
+  ],
+  "result": {
+    "id": "rubymod:ruby_button",
+    "count": 1
+  }
+}

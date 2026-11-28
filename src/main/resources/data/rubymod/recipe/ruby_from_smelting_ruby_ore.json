@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "ruby",
+  "ingredient": {
+    "item": "rubymod:ruby_ore"
+  },
+  "result": {
+    "id": "rubymod:ruby"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "rubymod:ruby_block"
+    }
+  },
+  "result": {
+    "id": "rubymod:ruby_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "values": [
+    "rubymod:ruby_ore",
+    "rubymod:deepslate_ruby_ore",
+    "rubymod:ruby_block",
+    "rubymod:ruby_stairs",
+    "rubymod:ruby_slab",
+    "rubymod:ruby_door",
+    "rubymod:ruby_trapdoor",
+    "rubymod:ruby_button",
+    "rubymod:ruby_pressure_plate"
+  ]
+}

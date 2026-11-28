@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "rubymod:ruby_block"
+    }
+  },
+  "result": {
+    "id": "rubymod:ruby_stairs",
+    "count": 4
+  }
+}
